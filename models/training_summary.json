@@ -1,0 +1,103 @@
+{
+  "is_synthetic": true,
+  "raw_rows": 3662,
+  "cleaned_rows": 3650,
+  "date_range": [
+    "2023-01-01",
+    "2024-12-30"
+  ],
+  "regression": {
+    "best_model": "Linear Regression",
+    "metrics": {
+      "Linear Regression": {
+        "MAE": 13.5705,
+        "RMSE": 19.2729,
+        "R2": 0.2441
+      },
+      "Random Forest Regressor": {
+        "MAE": 13.1293,
+        "RMSE": 19.5373,
+        "R2": 0.2232
+      }
+    },
+    "features": [
+      "temperature_c",
+      "humidity_pct",
+      "wind_speed_ms",
+      "pressure_hpa",
+      "month_sin",
+      "month_cos"
+    ],
+    "split": "chronological"
+  },
+  "classification": {
+    "best_model": "Logistic Regression",
+    "metrics": {
+      "Logistic Regression": {
+        "Accuracy": 0.9493,
+        "Precision": 0.8764,
+        "Recall": 0.9123,
+        "F1": 0.894,
+        "ROC_AUC": 0.9872,
+        "confusion_matrix": [
+          [
+            537,
+            22
+          ],
+          [
+            15,
+            156
+          ]
+        ],
+        "calibrated": true
+      },
+      "Random Forest Classifier": {
+        "Accuracy": 0.9479,
+        "Precision": 0.8595,
+        "Recall": 0.9298,
+        "F1": 0.8933,
+        "ROC_AUC": 0.986,
+        "confusion_matrix": [
+          [
+            533,
+            26
+          ],
+          [
+            12,
+            159
+          ]
+        ],
+        "calibrated": true
+      }
+    },
+    "features": [
+      "rainfall_mm",
+      "temperature_c",
+      "humidity_pct",
+      "wind_speed_ms",
+      "pressure_hpa",
+      "river_level_m",
+      "river_discharge_m3s",
+      "month_sin",
+      "month_cos"
+    ],
+    "split": "chronological"
+  },
+  "clustering": {
+    "n_clusters": 2,
+    "silhouette_score": 0.3568,
+    "cluster_counts": {
+      "0": 1391,
+      "1": 2259
+    },
+    "features": [
+      "rainfall_mm",
+      "temperature_c",
+      "humidity_pct",
+      "wind_speed_ms",
+      "pressure_hpa",
+      "river_level_m",
+      "river_discharge_m3s"
+    ]
+  }
+}
